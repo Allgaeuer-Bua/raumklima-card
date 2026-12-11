@@ -29,6 +29,12 @@ Eine schlanke, komplett lokale Home-Assistant-Lovelace-Karte zur übersichtliche
 
 ### Option 1: Über HACS (empfohlen)
 
+Direkt mit einem Klick in Home Assistant / HACS öffnen:
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Allgaeuer-Bua&repository=raumklima-card&category=plugin)
+
+**Oder manuell in HACS hinzufügen:**
+
 1. In Home Assistant **HACS** öffnen.
 2. Oben rechts auf das **Dreipunkt-Menü** → **Benutzerdefinierte Repositories** klicken.
 3. Repository-URL einfügen:
